@@ -46,5 +46,5 @@ docker load -i $(nix-build -A dockerImages.explorerApi --no-out-link)
 ```
 
 If you have no local changes, the build should be downloaded from
-the IOHK binary cache](https://hydra.iohk.io/jobset/Cardano/cardano-rest)
+the [IOHK binary cache](https://hydra.iohk.io/jobset/Cardano/cardano-rest)
 then loaded into the local Docker registry.
