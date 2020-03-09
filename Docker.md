@@ -7,11 +7,11 @@ The [docker-compose.yaml](./docker-compose.yml) in this repo provides a working 
 
 [PostgreSQL Documentation](https://www.postgresql.org/docs/current/libpq-pgpass.html)
 ```
-postgres:5432:cardano-db:postgres:a-secret-password
+postgres:5432:cexplorer:postgres:a-secret-password
 ```
 **./config/secrets/postgres_db**
 ```
-cardano-db
+cexplorer
 ```
 **./config/secrets/postgres_password**
 ```
