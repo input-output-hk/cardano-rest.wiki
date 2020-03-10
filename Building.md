@@ -1,0 +1,42 @@
+# Nix build (recommended)
+
+Use the Nix build if:
+
+1. You don't have Haskell development tools installed, but you do have Nix 
+1. You would like to cross-compile a build for Windows, or run the tests under 
+1. You would like to quickly grab a build of another branch from the Hydra cache, without needing to build it yourself.
+
+> :bulb: Follow the instructions in
+[iohk-nix/docs/nix.md](https://github.com/input-output-hk/iohk-nix/blob/master/docs/nix.md)
+to install Nix and set up the IOHK binary cache.
+
+To build the `cardano-explorer-api` for your current platform, use: 
+
+```
+nix-build -A cardano-explorer-api
+```
+
+To build the `cardano-tx-submit` for your current platform, use:
+
+```
+nix-build -A cardano-tx-submit
+```
+
+If you have no local changes in your git repo, then this will download the build from the Hydra cache rather than building locally.
+
+# Stack Build 
+
+Use [Haskell Stack](https://haskellstack.org/) to build this project:
+
+```
+stack build
+```
+
+Alternatively, you can build only a subset of the available executables. In particular:
+
+```
+stack build cardano-explorer-api
+stack build cardano-submit-api
+```
+
+for building the explorer API and the transaction submission API respectively. 
