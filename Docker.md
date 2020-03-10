@@ -1,4 +1,4 @@
-Docker builds of [cardano-explorer-api](https://hub.docker.com/repository/docker/inputoutput/cardano-explorer-api) and [cardano-tx-submit](https://hub.docker.com/repository/docker/inputoutput/cardano-tx-submit) are available on Docker Hub.
+Docker builds of [cardano-explorer-api](https://hub.docker.com/repository/docker/inputoutput/cardano-explorer-api) and [cardano-submit-api](https://hub.docker.com/repository/docker/inputoutput/cardano-submit-api) are available on Docker Hub.
 
 The [docker-compose.yaml](./docker-compose.yml) in this repo provides a working reference, and can be used as-is with the addition of database configuration files created, or used as a starting point to manage the stack of Cardano services.
 
@@ -41,7 +41,7 @@ Ensure that you have Nix installed and the IOHK binary cache enabled
 Then run these commands from the `cardano-rest` git repo:
 
 ```
-docker load -i $(nix-build -A dockerImages.txSubmit --no-out-link)
+docker load -i $(nix-build -A dockerImages.submitApi --no-out-link)
 docker load -i $(nix-build -A dockerImages.explorerApi --no-out-link)
 ```
 
