@@ -1,6 +1,6 @@
 # Nix build (recommended)
 
-Use the Nix build if:
+Use the [Nix](https://nixos.org) build if:
 
 1. You don't have Haskell development tools installed, but you do have Nix 
 1. You would like to cross-compile a build for Windows, or run the tests under 
@@ -26,7 +26,14 @@ If you have no local changes in your git repo, then this will download the build
 
 # Stack Build 
 
-Use [Haskell Stack](https://haskellstack.org/) to build this project:
+> :warning: Make sure you have the following system dependencies installed and available:
+>
+> - libsystemd-dev
+> - libz-dev
+> - libpq-dev
+> - libssl-dev
+
+Using [Haskell Stack](https://haskellstack.org/) to build the project: 
 
 ```
 stack build
@@ -40,3 +47,18 @@ stack build cardano-submit-api
 ```
 
 for building the explorer API and the transaction submission API respectively. 
+
+# Cabal Build
+
+> :warning: Make sure you have the following system dependencies installed and available:
+>
+> - libsystemd-dev
+> - libz-dev
+> - libpq-dev
+> - libssl-dev
+
+Using [Cabal](https://www.haskell.org/cabal/) to build the project: 
+
+```
+cabal build
+```
