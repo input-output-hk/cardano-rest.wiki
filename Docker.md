@@ -9,15 +9,17 @@ The [docker-compose.yaml](./docker-compose.yml) in this repo provides a working 
 ```
 postgres:5432:cexplorer:postgres:a-secret-password
 ```
-**./config/docker/secrets/postgres_db**
+and `chmod 0600 ./config/pgpass`
+
+**./config/secrets/postgres_db**
 ```
 cexplorer
 ```
-**./config/docker/secrets/postgres_password**
+**./config/secrets/postgres_password**
 ```
 a-secret-password
 ```
-**./config/docker/secrets/postgres_user**
+**./config/secrets/postgres_user**
 ```
 postgres
 ```
