@@ -16,10 +16,10 @@ To build the `cardano-explorer-api` for your current platform, use:
 nix-build -A cardano-explorer-api
 ```
 
-To build the `cardano-tx-submit` for your current platform, use:
+To build the `cardano-submit-api` for your current platform, use:
 
 ```
-nix-build -A cardano-tx-submit
+nix-build -A cardano-submit-api
 ```
 
 If you have no local changes in your git repo, then this will download the build from the Hydra cache rather than building locally.
