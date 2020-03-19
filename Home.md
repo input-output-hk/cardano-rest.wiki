@@ -1,6 +1,7 @@
 # User Guides
 
-- [Api Documentation](https://input-output-hk.github.io/cardano-rest/explorer-api)
+- [Api Documentation (cardano explorer-api)](https://input-output-hk.github.io/cardano-rest/explorer-api)
+- [Api Documentation (cardano submit-api)](https://input-output-hk.github.io/cardano-rest/submit-api)
 - [Using Docker](https://github.com/input-output-hk/cardano-rest/wiki/Docker)
 
 # Developer Guides
