@@ -13,13 +13,13 @@ to install Nix and set up the IOHK binary cache.
 To build the `cardano-explorer-api` for your current platform, use: 
 
 ```
-nix-build -A cardano-explorer-api
+nix-build -A scripts.staging.explorer-api
 ```
 
 To build the `cardano-submit-api` for your current platform, use:
 
 ```
-nix-build -A cardano-submit-api
+nix-build -A scripts.staging.submit-api
 ```
 
 If you have no local changes in your git repo, then this will download the build from the Hydra cache rather than building locally.
