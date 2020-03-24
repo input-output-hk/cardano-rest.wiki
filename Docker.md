@@ -1,5 +1,12 @@
 Docker builds of [cardano-explorer-api](https://hub.docker.com/repository/docker/inputoutput/cardano-explorer-api) and [cardano-submit-api](https://hub.docker.com/repository/docker/inputoutput/cardano-submit-api) are available on Docker Hub.
 
+Every release is tagged using semantic versioning and pushed to Docker Hub. For instance, images for the release 2.0.0 can be pulled from Docker Hub via:
+
+``` 
+$ docker pull inputoutput/cardano-explorer-api:2.0.0
+$ docker pull inputoutput/cardano-submit-api:2.0.0
+```
+
 The [docker-compose.yaml](https://github.com/input-output-hk/cardano-rest/blob/master/docker-compose.yml) in this repository provides a working reference, and can be used as-is **with the addition of database configuration files** to manage the stack of Cardano services.
 
 ## How To Configure
