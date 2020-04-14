@@ -13,7 +13,7 @@ $ docker pull inputoutput/cardano-node:latest
 $ docker pull inputoutput/cardano-db-sync:latest
 ```
 
-See [docker-compose.yaml](https://github.com/input-output-hk/cardano-rest/blob/master/docker-compose.yml) for an example setup wiring these components together.
+See also [docker-compose.yaml](https://github.com/input-output-hk/cardano-db-sync/blob/master/docker-compose.yml) for an example setup wiring these components together.
 
 # Nix build (recommended)
 
