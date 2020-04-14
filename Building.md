@@ -1,3 +1,20 @@
+# Pre-Requisite
+
+## cardano-db-sync
+
+If you intend to run `cardano-submit-api` or `cardano-explorer-api`, you'll need to connect to either a running a `cardano-node` or a postgresql database filled with data from `cardano-db-sync`. 
+
+Instructions on how to build `cardano-node` and `cardano-db-sync` can be found [here](https://github.com/input-output-hk/cardano-db-sync/blob/master/doc/building-running.md#building-and-running-the-cardano-db-sync-node).
+
+Alternatively, docker images are also provided for these components and available on DockerHub:
+
+```
+$ docker pull inputoutput/cardano-node:latest
+$ docker pull inputoutput/cardano-db-sync:latest
+```
+
+See [docker-compose.yaml](https://github.com/input-output-hk/cardano-rest/blob/master/docker-compose.yml) for an example setup wiring these components together.
+
 # Nix build (recommended)
 
 Use the [Nix](https://nixos.org) build if:
