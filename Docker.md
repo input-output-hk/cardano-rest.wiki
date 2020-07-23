@@ -47,17 +47,48 @@ $ curl http://localhost:8100/api/txs/last
 
 Will give you the last few transactions known on the network. 
 
-## How To Stop
+## Start the full stack in _detached_ mode, then view output from containers
+
 ```
-CTRL+C
-docker-compose down
+docker-compose up -d --build && docker-compose logs -f
+```
+The initial sync will take some time, but you can stop and resume at any point if **retaining the data volumes**. 
+
+## List containers
+```
+docker-compose ps -a
+```
+Show logs from a specific service
+```
+docker-compose logs -f cardano-explorer-api
+```
+## Display running processes
+```
+docker-compose top
+```
+## Stop the stack
+```
+docker-compose stop
+```
+## Rebuild database during version upgrade
+When instructed to rebuild the DB, retaining the `cardano-node` data volume is important to minimize the sync time:
+``` console
+docker-compose stop
+docker volume ls
+# copy the volume ending in *_postgres-data to the clipboard
+docker volume rm [PASTE]
+docker-compose pull # this will fetch the update if the `latest` tag is present in your compose file
+docker-compose start --force-recreate
 ```
 
-or if wishing to remove data volumes
-
+## Stop and remove containers, networks, images, and volumes
+:warning: Only do this if you need to wipe all state from the host.
 ```
 docker-compose down -v
 ```
+
+## Troubleshooting
+If you have a port clash on the host, change the mapping in the [docker-compose](https://github.com/input-output-hk/cardano-rest/blob/master/docker-compose.yml)
 
 ### Building the Docker image locally
 
