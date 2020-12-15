@@ -11,4 +11,5 @@
 
 # Maintainer Guides
 
+- [Release Checklist](https://github.com/input-output-hk/cardano-rest/wiki/Release-Checklist)
 - [Code Review Guidelines](https://github.com/input-output-hk/adrestia/wiki/Code-Review-Guidelines)
